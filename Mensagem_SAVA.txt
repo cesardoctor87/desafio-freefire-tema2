@@ -1,0 +1,5 @@
+Boa tarde, professor(a).
+Segue em anexo o trabalho referente ao *Desafio Free Fire – Tema 2 (Nível Novato)*,
+desenvolvido para a disciplina *Estrutura de Dados*.
+Atenciosamente,
+Inácio César Lopes de Morais – Curso de Análise e Desenvolvimento de Sistemas (Faculdade Estácio).

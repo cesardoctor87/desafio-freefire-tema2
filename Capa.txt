@@ -1,0 +1,11 @@
+FACULDADE: Estácio
+CURSO: Análise e Desenvolvimento de Sistemas
+DISCIPLINA: Estrutura de Dados
+
+TRABALHO: Desafio Free Fire – Tema 2 (Nível Novato)
+
+Aluno: Inácio César Lopes de Morais
+Data: 31/10/2025
+
+Professor: ______________________________________
+Nota: ______ / 10
