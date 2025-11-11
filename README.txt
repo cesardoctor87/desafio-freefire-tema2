@@ -21,6 +21,3 @@ Como compilar e executar (Linux/macOS/Windows com gcc):
 1) Abrir terminal na pasta dos arquivos.
 2) Compilar: gcc main.c -o freefire_mochila
 3) Executar: ./freefire_mochila   (ou freefire_mochila.exe no Windows)
-
-Observações:
-- Arquivo pronto para envio no SAVA ou upload no GitHub, conforme solicitado.
